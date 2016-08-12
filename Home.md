@@ -1,1 +1,1 @@
-Welcome to the d0p3tbot wiki!
+For now, please refer to the README.md
